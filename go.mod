@@ -1,6 +1,6 @@
 module github.com/jo-hoe/google-sheets
 
-go 1.25.0
+go 1.24
 
 require golang.org/x/oauth2 v0.36.0
 
